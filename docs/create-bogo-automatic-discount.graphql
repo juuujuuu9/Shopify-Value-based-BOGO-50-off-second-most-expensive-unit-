@@ -1,0 +1,25 @@
+# Create automatic BOGO discount (Valentine's - 50% off second-most expensive line)
+# Run in GraphiQL: http://localhost:3457/graphiql (with shopify app dev running)
+#
+# Uses functionHandle "value-bogo" so no functionId lookup needed.
+# Our function only runs when discount has Product discount class.
+
+mutation CreateBogoAutomaticDiscount($automaticAppDiscount: DiscountAutomaticAppInput!) {
+  discountAutomaticAppCreate(automaticAppDiscount: $automaticAppDiscount) {
+    userErrors {
+      field
+      message
+    }
+    automaticAppDiscount {
+      discountId
+      title
+      startsAt
+      endsAt
+      status
+      appDiscountType {
+        appKey
+        functionId
+      }
+    }
+  }
+}

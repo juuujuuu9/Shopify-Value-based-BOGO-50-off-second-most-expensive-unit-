@@ -1,0 +1,14 @@
+{
+  "automaticAppDiscount": {
+    "title": "Valentine's BOGO 50% off second item",
+    "functionHandle": "value-bogo",
+    "discountClasses": ["PRODUCT"],
+    "startsAt": "2026-02-01T00:00:00Z",
+    "endsAt": "2026-02-28T23:59:59Z",
+    "combinesWith": {
+      "orderDiscounts": false,
+      "productDiscounts": false,
+      "shippingDiscounts": true
+    }
+  }
+}

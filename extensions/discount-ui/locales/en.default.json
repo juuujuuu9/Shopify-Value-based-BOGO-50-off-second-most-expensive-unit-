@@ -1,0 +1,13 @@
+{
+  "name": "Valentine's BOGO 50%",
+  "description": "Discount UI for Valentine's BOGO",
+  "title": "Valentine's BOGO 50%",
+  "loading": "Loading...",
+  "intro": "This discount applies 50% off to the second-most expensive item in the cart. Optionally enable Shipping to offer free delivery for the same discount.",
+  "discountClasses": {
+    "product": "Product discount (50% off second item)",
+    "order": "Order discount",
+    "shipping": "Shipping discount (free delivery)"
+  },
+  "error": "Unable to update discount types. Please try again."
+}

@@ -1,0 +1,22 @@
+# Optional: list existing app discounts to see functionId / confirm the app is active.
+# Run in GraphiQL: http://localhost:3457/graphiql
+
+query ListAppDiscounts {
+  discountNodes(first: 25, query: "type:automatic_app") {
+    nodes {
+      id
+      discount {
+        ... on DiscountAutomaticApp {
+          title
+          status
+          startsAt
+          endsAt
+          appDiscountType {
+            appKey
+            functionId
+          }
+        }
+      }
+    }
+  }
+}
